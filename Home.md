@@ -5,7 +5,7 @@ DAO on Arbitrum: https://admin.daohaus.club/#/molochv3/0xa4b1/0x61fcfe0bfadc00a7
 ## Repos
 
 - Site: https://yeet-site.vercel.app/
-- App: https://yeet-haus.vercel.app/
+- MVP: https://yeet-mvp.vercel.app/
 - DAO: https://yeet-dao.vercel.app/
 
 ## Todo
